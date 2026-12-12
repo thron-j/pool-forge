@@ -34,3 +34,19 @@ Pool Forge will be a free download from the Microsoft Store, and comes with a 30
 
 <sub>Pool Forge is proprietary software © 2026 J.E. Horizon LLC. All rights reserved. This repository is an announcement page and contains no source code.<br>
 NVIDIA, GeForce and RTX are trademarks of NVIDIA Corporation. Pool Forge is not affiliated with, sponsored by or endorsed by NVIDIA. Microsoft and Windows are trademarks of the Microsoft group of companies.</sub>
+
+## Attribution
+
+Credit for the original repository material.
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+```bibtex
+@misc{jarvis2026poolforge,
+  author = {Jarvis, Thomas D.},
+  title = {Pool Forge announcement},
+  year = {2026},
+  url = {https://github.com/thron-j/pool-forge},
+  note = {Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)}
+}
+```
