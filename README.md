@@ -14,6 +14,8 @@
 
 ---
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 ## Coming soon to the Microsoft Store
 
 Pool Forge, from **J.E. Horizon**, takes the GeForce RTX 50 series graphics cards already sitting in your PC and **forges them into one pool** for running AI.
@@ -50,3 +52,7 @@ Credit for the original repository material.
   note = {Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
